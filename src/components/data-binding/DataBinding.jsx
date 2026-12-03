@@ -17,7 +17,7 @@ const DataBinding = () => {
     setStyleClass("bg-success text-white");
     // setStock();
   }, []);
-  var username = "john";
+
   return (
     <div className="container-fluid">
       <h2 className={`border border-2 p-3 border-danger ${styleClass}`}>

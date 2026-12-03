@@ -1,0 +1,11 @@
+{
+  "title": "Apple iphone 16",
+  "price": "69900",
+  "image": "iphone-white.png",
+  "ratings": {
+    "rate": 4.6,
+    "ratings": 170567,
+    "reviews": 45822
+  },
+  "offers": ["offer1", "offer2", "offer3"]
+}
